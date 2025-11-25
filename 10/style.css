@@ -1,0 +1,21 @@
+@font-face {
+    font-family: horror;
+    src: url(./Melted\ Monster.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    color: rgb(255, 4, 4);
+    font-family: horror ;
+    background-color: black;
+    font-weight: 100; 
+}
+
